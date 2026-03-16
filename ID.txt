@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宠物身份档案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #f3f4f6; font-family: -apple-system, sans-serif; }
+        .profile-card { max-width: 400px; margin: 20px auto; }
+    </style>
+</head>
+<body class="p-4">
+
+    <div class="profile-card bg-white rounded-3xl shadow-xl overflow-hidden mt-8">
+        <div class="h-64 bg-gray-200 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=1000" 
+                 alt="Pet Photo" class="w-full h-full object-cover">
+        </div>
+
+        <div class="p-6 text-center">
+            <h1 class="text-3xl font-bold text-gray-800">馒头 (Manto)</h1>
+            <p class="text-orange-500 font-medium mt-1">一只友好的金毛寻回犬 ??</p>
+            
+            <div class="mt-6 flex justify-around border-t border-b py-4 text-sm text-gray-500">
+                <div><span class="block font-bold text-gray-800">性别</span>公</div>
+                <div><span class="block font-bold text-gray-800">年龄</span>3岁</div>
+                <div><span class="block font-bold text-gray-800">状态</span>已绝育</div>
+            </div>
+
+            <div class="mt-8 space-y-3">
+                <a href="tel:13800000000" 
+                   class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-2xl shadow-lg transition duration-200 text-lg">
+                   ?? 联系主人 (紧急)
+                </a>
+                <p class="text-xs text-gray-400">如果我迷路了，请给我的家人打电话</p>
+            </div>
+        </div>
+
+        <div class="p-6 bg-gray-50 space-y-4">
+            <div>
+                <h3 class="font-bold text-gray-700">?? 家庭住址</h3>
+                <p class="text-gray-600 text-sm">XX省XX市XX区XX街道XX小区</p>
+            </div>
+            <div>
+                <h3 class="font-bold text-gray-700">?? 健康/过敏信息</h3>
+                <p class="text-gray-600 text-sm">对鸡肉过敏，正在服用皮肤药。性格胆小，请勿大声驱赶。</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-8 text-gray-400 text-xs">
+        <p>Powered by MyPetID Project</p>
+    </footer>
+
+</body>
+</html>
